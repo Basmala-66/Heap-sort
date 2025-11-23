@@ -1,4 +1,3 @@
-# Heap-sort
 
 # Heap Sort Program
 
